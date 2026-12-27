@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krishnendu | Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #eef2ff;
+      --ink: #14215c;
+      --card: #ffffff;
+      --tomato: #ff6347;
+      --dark-red: #8b0000;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: "Figtree", sans-serif;
+      color: var(--ink);
+      background: var(--bg) radial-gradient(#c3ccf5 1.5px, transparent 1.5px);
+      background-size: 22px 22px;
+    }
+    main {
+      width: 100%;
+      max-width: 620px;
+      padding: 40px 28px;
+      text-align: center;
+      background: var(--card);
+      border: 3px solid var(--ink);
+      border-radius: 28px;
+      box-shadow: 10px 10px 0 var(--ink);
+    }
+    button {
+      font: 800 28px "Bricolage Grotesque", sans-serif;
+      padding: 14px 34px;
+      margin-bottom: 32px;
+      border: none;
+      border-radius: 19px;
+      background: var(--tomato);
+      color: white;
+      box-shadow: 0 8px 0 var(--dark-red);
+      cursor: pointer;
+      transition: transform 0.1s, box-shadow 0.1s;
+    }
+    button:active {
+      transform: translateY(8px);
+      box-shadow: 0 0 0 var(--dark-red);
+    }
+    button:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
+    h1 {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-size: clamp(34px, 8vw, 52px);
+      line-height: 1.1;
+    }
+    .role { margin-top: 12px; font-weight: 600; color: #4a568f; }
+    section {
+      margin-top: 32px;
+      padding-top: 28px;
+      border-top: 3px dashed #c3ccf5;
+    }
+    h2 { font-family: "Bricolage Grotesque", sans-serif; margin-bottom: 12px; }
+    section p { line-height: 1.7; }
+  </style>
+</head>
+<body>
+  <main>
+    <button type="button">Krishnendu</button>
+    <h1>Hi, I'm Krishnendu</h1>
+    <p class="role">Aspiring web developer, student and creative thinker</p>
+    <section>
+      <h2>My biography</h2>
+      <p>Hello! I am Krishnendu, a passionate student interested in web development, technology, and creative design. I am always eager to learn and build new things.</p>
+    </section>
+  </main>
+</body>
+</html>
